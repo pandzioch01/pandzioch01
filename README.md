@@ -1,7 +1,3 @@
-# 💫 O mnie:
-Pomagam małym firmom tworzyć i rozwijać strony internetowe, które wyglądają profesjonalnie, działają sprawnie na różnych urządzeniach i ułatwiają klientom kontakt z firmą.<br><br>Każda firma jest inna, dlatego mój sposób pracy jest elastyczny i oparty na współpracy. Poświęcam czas na poznanie celów, pomysłów, odbiorców i priorytetów klienta, zanim zdecydujemy, jak strona powinna działać i wyglądać.<br><br>Wspólnie planujemy projekt i pozostajemy w stałym kontakcie przez cały proces jego realizacji. Słucham opinii, jasno przedstawiam dostępne możliwości i dostosowuję kierunek prac do zmieniających się potrzeb klienta — tak, aby gotowa strona naprawdę pasowała do jego firmy.<br><br>Szukam pracy i nowych projektów. Chętnie uczę się również nowych rzeczy i rozwijam swoje umiejętności.<br><br>Poza pracą interesuję się także żeglarstwem i psychologią.
-
-
 ## 🌐 Media społecznościowe:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_pandzioch) [![E-mail](https://img.shields.io/badge/E--mail-D14836?logo=gmail&logoColor=white)](mailto:ajankowski.kontakt@gmail.com) 
 
